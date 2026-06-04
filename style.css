@@ -1,0 +1,48 @@
+/* পুরো স্ক্রিনের বেসিক সেটিংস */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+/* টুলের মূল বক্স */
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px; /* মোবাইলের জন্য পারফেক্ট সাইজ */
+    text-align: center;
+}
+
+/* ইনপুট এবং কন্ট্রোলারের ডিজাইন */
+input[type="file"] {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.controls {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column; /* মোবাইলে ওপর-নিচে দেখাবে */
+    gap: 10px;
+    text-align: left;
+}
+
+/* ভিডিও এবং ফ্রেমের আসল ম্যাজিক */
+.video-container {
+    display: inline-block;
+    max-width: 100%;
+    transition: all 0.3s ease; /* ফ্রেম পরিবর্তনের অ্যানিমেশন */
+    box-sizing: border-box;
+}
+
+video {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
